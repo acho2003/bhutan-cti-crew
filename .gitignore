@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+venv.bak/
+venv_old/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+.poetry
+
+# pyright / mypy
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Build
+build/
+dist/
+*.egg-info/
+.installed.cfg
+lib64/
+
+# VS Code
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# SQLite
+*.sqlite3
+
+# Env files
+.env
+.env.*
+
+# Node (if frontend present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.swp
+*~
+*.tmp
+
+# Coverage reports
+coverage/
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# Optional: ignore model or large data files
+models/
+data/
+*.bin
+*.pt
+*.ckpt
+
+# Keep this file itself
+!.gitignore
